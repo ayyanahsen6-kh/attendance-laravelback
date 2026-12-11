@@ -29,7 +29,6 @@ Thumbs.db
 !.env.example
 README.md
 .env.example
-database/seeders/DatabaseSeeder.php
 *.sql
 *.sqlite
 *.zip
